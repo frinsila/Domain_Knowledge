@@ -1,5 +1,5 @@
 # Domain_Knowledge
-
+```tree
 domains/
 │
 ├── 01_core/
